@@ -19,5 +19,8 @@
   "bugs": {
     "url": "https://github.com/hMatoba/piexifjs/issues"
   },
-  "homepage": "https://github.com/hMatoba/piexifjs"
+  "homepage": "https://github.com/hMatoba/piexifjs",
+  "devDependencies": {
+    "exiftool-vendored": "^35.19.0"
+  }
 }
