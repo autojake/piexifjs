@@ -3,6 +3,9 @@
   "version": "1.0.6",
   "description": "Read and write exif.",
   "main": "piexif.js",
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  },
   "repository": {
     "type": "git",
     "url": "https://github.com/hMatoba/piexifjs.git"
